@@ -1,0 +1,6 @@
+PyQt5>=5.15
+pydicom>=2.3
+SimpleITK>=2.2
+numpy>=1.22
+nibabel>=4.0
+
